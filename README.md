@@ -12,6 +12,61 @@
 
 > 本仓库保留 Cadence 学习原版。历史报告用于复盘，未随工程包附上。下文的报告数字对应设计过程中不同时间的检查记录。尚未对归档板重新执行全板 DRC，未附实板上电或功能测试结果。打样前请先核对文末的 U2 供电问题。
 
+## 在线看板
+
+![GD32F103ZET6 四层 PCB 斜视装配图](04_3D/Assembly.png)
+
+[俯视装配图](04_3D/Plan.png) · [11 页原理图 PDF](01_Schematic/GD32F103-Schematic.pdf) · [PCB 顶层](02_PCB/1_TOP.png) · [PCB 底层](02_PCB/4_BOTTOM.png) · [物料清单](05_BOM/BOM.csv) · [工程图集](08_Images/Gallery.md)
+
+**150 × 90 mm · 4 层 · 177 个顶层器件 / 15 个底层器件 · 564 个过孔位置记录**
+
+装配图由工程 STEP 网格渲染，顶面叠加板文件中的走线、焊盘及丝印。配色为展示用，模型含简化外形。点击图片可查看大图。
+
+### 原理图
+
+![第 05 页 · MCU 最小系统](01_Schematic/05.png)
+
+| 页码 | 打开高清图 |
+| --- | --- |
+| 01 | [封面](01_Schematic/01.png) |
+| 02 | [版本记录](01_Schematic/02.png) |
+| 03 | [系统框图（预留）](01_Schematic/03.png) |
+| 04 | [电源](01_Schematic/04.png) |
+| 05 | [MCU](01_Schematic/05.png) |
+| 06 | [RS-232 / RS-485 / CAN](01_Schematic/06.png) |
+| 07 | [USB / BLE / Wi-Fi](01_Schematic/07.png) |
+| 08 | [外部存储](01_Schematic/08.png) |
+| 09 | [电机与继电器](01_Schematic/09.png) |
+| 10 | [按键与 LED](01_Schematic/10.png) |
+| 11 | [其他接口与采集](01_Schematic/11.png) |
+
+图纸按与归档 DSN 校验值一致的副本所导出的 OrCAD EDIF 重绘，保留原页序和原图框。第 03 页原始导出仅有图框。字体、弧线和标注位置可能与 Capture 显示有差异，连接关系以 DSN 和网表为准。
+
+### 布局与布线
+
+![Allegro 顶层走线及器件位置](02_PCB/1_TOP.png)
+
+![四层导体对照](08_Images/Layers.png)
+
+[顶层](02_PCB/1_TOP.png) · [地层](02_PCB/2_GND.png) · [电源层](02_PCB/3_POWER.png) · [底层](02_PCB/4_BOTTOM.png) · [叠层示意](02_PCB/Stackup.png) · [器件坐标](02_PCB/Component-positions.csv)
+
+四层按同一俯视方向显示，底层未翻面。用 Allegro Extracta 提取的几何数据重绘，突出走线、焊盘和过孔，铜皮及避空区以轮廓表示。孔径和文字样式为示意，不能用作生产底片。
+
+## 文件导航
+
+| 目录 | 内容 |
+| --- | --- |
+| [01_Schematic](01_Schematic) | OrCAD 原理图、工程文件、跨页表、PDF 与逐页预览 |
+| [02_PCB](02_PCB) | 四层板 BRD、PST 网表、XML、坐标、各层高清图与叠层示意 |
+| [03_Library](03_Library) | 从板内导出的 45 种封装、55 个焊盘栈、10 种 Flash 符号，以及原理图符号索引 |
+| [04_3D](04_3D) | 装配 STEP、器件模型压缩包、覆盖清单和两张渲染图 |
+| [05_BOM](05_BOM/BOM.csv) | 192 个位号按板内标称值与封装汇总为 79 组，采购前须复核料号、耐压及不装件 |
+| [06_Gerber](06_Gerber/Fabrication-status.md) | 生产文件状态与投板前核对事项，未提供 Gerber 和钻孔文件 |
+| [07_Documents](07_Documents/Design-notes.md) | 六个设计问题、排查方法与检查记录 |
+| [08_Images](08_Images/Gallery.md) | 装配和电路图集 |
+
+建议下载仓库 ZIP 浏览分类资料。需要沿用 Cadence 原有相对路径时，请使用顶部的原始工程包。原理图符号保存在 DSN 设计缓存中，未分发整套外部 OLB 库。
+
 ## 我负责的工作
 
 - **原理图绘制**　按电源、主控、通信、存储和驱动等功能拆分页面，整理跨页网络、器件位号和封装属性。结合启动配置、复位、时钟和下载接口理解主控最小系统。
@@ -105,7 +160,7 @@ Net Shorts Check 只覆盖网络短路。设计过程中，短路专项检查曾
 
 应先核对[厂商资料](https://www.ti.com/product/TLV1117LV/part-details/TLV1117LV12DCYR)、原理图属性、BOM 和实际采购料号，确认目标电压及器件引脚。若是库属性或选型有误，应在原理图端修正，重新生成网表并复核。此处保留原始文件，尚未确认实际装配型号或输出电压。
 
-## 工程文件与打开方式
+## 原始压缩包内的文件与打开方式
 
 解压后保留原目录结构。使用 OrCAD Capture 打开 OPJ 或 DSN，使用 Allegro PCB Editor 打开 GD32F103_4L.brd。
 
@@ -118,4 +173,4 @@ Net Shorts Check 只覆盖网络短路。设计过程中，短路专项检查曾
 | `allegro/art_param.txt` | 光绘参数 |
 | `allegro/*Preview.step、allegro/3D_Models/` | 装配预览、模型和位号覆盖表 |
 
-外部符号库和封装库未整套分发，跨电脑编辑或重新生成网表时可能需要重新指定库路径。装配预览中，128 个位号使用 KiCad 通用模型，1 个使用 TF 卡座模型，63 个使用 Allegro 简化外形。具体对应关系见模型覆盖表，结构设计前还需对照实际器件尺寸。
+原始压缩包中未整套分发外部符号库和封装库，跨电脑编辑或重新生成网表时可能需要重新指定库路径。装配预览中，128 个位号使用 KiCad 通用模型，1 个使用 TF 卡座模型，63 个使用 Allegro 简化外形。具体对应关系见模型覆盖表，结构设计前还需对照实际器件尺寸。
