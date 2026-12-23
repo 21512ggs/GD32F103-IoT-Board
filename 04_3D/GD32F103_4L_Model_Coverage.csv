@@ -1,0 +1,193 @@
+﻿Reference,PCB value,Allegro footprint,STEP in assembly preview,Source type
+BAT1,BS-12-B3AA009,CONN_BS-12-B3AA009,,Simplified Allegro body only
+BZ1,HNB09A03,BEEP_HYT-0905,,Simplified Allegro body only
+C1,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C2,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C3,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C4,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C5,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C6,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C7,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C8,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C9,100nF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C10,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C11,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C12,27pF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C13,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C14,47uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C15,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C16,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C17,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C18,10uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C19,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C20,27pF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C21,27pF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C22,18pF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C23,18pF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C24,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C25,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C26,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C27,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C28,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C29,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C30,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C31,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C32,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C33,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C34,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C35,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C36,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C37,1uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C38,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C39,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C40,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C41,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C42,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C43,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C44,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C45,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C46,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C47,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C48,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C49,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C50,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C51,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C52,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C53,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C54,10uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C55,10uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C56,1uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C57,1uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C58,1uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C59,1uF,C0603,C_0603_1608Metric.step,KiCad generic package (not exact MPN)
+C60,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C61,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+C62,0.1uF,C0805,C_0805_2012Metric.step,KiCad generic package (not exact MPN)
+D1,SMAJ13A,DO-214AC,,Simplified Allegro body only
+D2,SS14,DO-214AC,,Simplified Allegro body only
+D3,LED-G,LED0603,,Simplified Allegro body only
+D4,BAT54C,SOT-23,,Simplified Allegro body only
+D5,LED-G,LED0603,,Simplified Allegro body only
+D6,SS14,DO-214AC,,Simplified Allegro body only
+D7,LED-GY,LED0603,,Simplified Allegro body only
+D8,LED-B,LED0603,,Simplified Allegro body only
+D9,LED-R,LED0603,,Simplified Allegro body only
+F1,0467003.NRHF,FUSE0603,,Simplified Allegro body only
+J1,HX_5AW,CON_1X5_254_W,,Simplified Allegro body only
+J2,Header1*2,HEAD_1X2_254,,Simplified Allegro body only
+J3,D-DMR009PF-D002,CON_DB9FLE_2031-2_F,,Simplified Allegro body only
+J4,HX_3AW,CON_1X3_254_W,,Simplified Allegro body only
+J5,HX_3AW,CON_1X3_254_W,,Simplified Allegro body only
+J6,USB_B_MINI,CONN_USB_B_MINI,,Simplified Allegro body only
+J7,TF_01A,CON_TF_01A,HRO_TF-01A_C91145.step,Local HRO TF-01A model
+J8,HX_3AW,CON_1X3_254_W,,Simplified Allegro body only
+J9,HX_3AW,CON_1X3_254_W,,Simplified Allegro body only
+J10,PH-5AW,CON_1X5_200_W,,Simplified Allegro body only
+J11,HX_3AW,CON_1X3_254_W,,Simplified Allegro body only
+J12,Header1*4,HEAD_1X4_254,,Simplified Allegro body only
+J13,ZJY240S10Z0TG01,LCD_SPI_ZJY240,,Simplified Allegro body only
+J14,Header1*5,HEAD_1X5_254,,Simplified Allegro body only
+J15,Header1*3,HEAD_1X3_254,,Simplified Allegro body only
+K1,HFD4/5-S,HFD45_S,,Simplified Allegro body only
+L1,3.3uH,L2_1300X1030,,Simplified Allegro body only
+LED1,LED-R/G,LED3_TH_200X159,,Simplified Allegro body only
+P1,DC-JACK-3P,CON_DC-JACK-3P_DC005,,Simplified Allegro body only
+Q1,MMBT3906,SOT-23,,Simplified Allegro body only
+Q2,MMBT3904LT1,SOT-23,,Simplified Allegro body only
+Q3,BLM7002,SOT-23,,Simplified Allegro body only
+R1,10mOhm,R2512,,Simplified Allegro body only
+R2,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R3,30.1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R4,4.12K,R0402,,Simplified Allegro body only
+R5,330R,R0402M,,Simplified Allegro body only
+R6,1M_DNP,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R7,10M_DNP,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R8,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R9,47K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R10,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R11,100R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R12,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R13,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R14,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R15,120,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R16,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R17,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R18,0R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R19,120,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R20,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R21,1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R22,1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R23,10K_DNP,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R24,1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R25,330R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R26,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R27,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R28,1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R29,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R30,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R31,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R32,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R33,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R34,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R35,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R36,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R37,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R38,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R39,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R40,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R41,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R42,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R43,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R44,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R45,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R46,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R47,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R48,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R49,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R50,3K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R51,1K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R52,100K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R53,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R54,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R55,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R56,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R57,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R58,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R59,470R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R60,4.99K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R61,4.99K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R62,33R,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R63,4-7K,RES_GL5506,,Simplified Allegro body only
+R64,4-7K,RES_GL5506,,Simplified Allegro body only
+R65,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R66,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R67,4.7K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R68,40.2K_DNP,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R69,10K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+R70,2.4K,R0603,R_0603_1608Metric.step,KiCad generic package (not exact MPN)
+SW1,XKB7070,SW_7X7,,Simplified Allegro body only
+SW2,KH-6X6X5H-STM,PUSH4_DTSMW-65,,Simplified Allegro body only
+SW3,KH-6X6X5H-STM,PUSH4_DTSMW-65,,Simplified Allegro body only
+SW4,KH-6X6X5H-STM,PUSH4_DTSMW-65,,Simplified Allegro body only
+SW5,KH-6X6X5H-STM,PUSH4_DTSMW-65,,Simplified Allegro body only
+SW6,KH-6X6X5H-STM,PUSH4_DTSMW-65,,Simplified Allegro body only
+U1,TMI3253SH,SOT23-6,,Simplified Allegro body only
+U2,TLV1117LV12,SOT-223,,Simplified Allegro body only
+U3,GD32F103ZET6,LQFP144-050_22X22MM,LQFP-144_20x20mm_P0.5mm.step,KiCad generic package (not exact MPN)
+U4,BL1551B,SC70-6_065_125X200,,Simplified Allegro body only
+U5,BL1551B,SC70-6_065_125X200,,Simplified Allegro body only
+U6,SP3232EEY-L/TR,TSSOP16_065_500X440,,Simplified Allegro body only
+U7,SIT3485ESA,SOP8_127_490X390,,Simplified Allegro body only
+U8,SIT65HVD230DR,SOP8_127_490X390,,Simplified Allegro body only
+U9,BLE_CH9140,BLE_CH9140,,Simplified Allegro body only
+U10,ESP-12F,ESP_12F,,Simplified Allegro body only
+U11,GD25Q128CSIG,SOP8_127_530X530,,Simplified Allegro body only
+U12,AT24C02D,SOP8_127_490X390,,Simplified Allegro body only
+U13,LY62256SL-70LL,SOP28_127_185X086,,Simplified Allegro body only
+U14,LTV-247,SOP16_127_1030X440,,Simplified Allegro body only
+U15,HT7K1201,SOT23-6,,Simplified Allegro body only
+U16,HT7K1201,SOT23-6,,Simplified Allegro body only
+U17,DS18B20U+T&R,TSSOP8_065_300X300,,Simplified Allegro body only
+U18,INA168NA/250,SOT23-5,,Simplified Allegro body only
+Y1,8.000MHz,XTAL2_220X80,,Simplified Allegro body only
+Y2,32.768KHz,XTAL_AB38T,,Simplified Allegro body only
