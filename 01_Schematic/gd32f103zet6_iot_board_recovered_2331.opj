@@ -1,0 +1,322 @@
+(ExpressProject ""
+  (ProjectVersion "19981106")
+  (ProjectType "PCB")
+  (Folder "Design Resources"
+    (Folder "Library")
+    (File ".\gd32f103zet6_iot_board_recovered_2331.dsn"
+      (Type "Schematic Design"))
+    (BuildFileAddedOrDeleted "x")
+    (CompileFileAddedOrDeleted "x")
+    (NoModify)
+    (ANNOTATE_Scope "0")
+    (ANNOTATE_Mode "1")
+    (ANNOTATE_Action "0")
+    (Annotate_Page_Order "0")
+    (ANNOTATE_Reset_References_to_1 "FALSE")
+    (ANNOTATE_No_Page_Number_Change "FALSE")
+    (ANNOTATE_Property_Combine "{Value}{Source Package}{POWER_GROUP}")
+    (ANNOTATE_IncludeNonPrimitive "FALSE")
+    (ANNOTATE_PreserveDesignator "FALSE")
+    (ANNOTATE_PreserveUserEdits "FALSE")
+    (ANNOTATE_Refdes_Control_Required "FALSE")
+    (Update_Instace_for_External_Design "FALSE")
+    (Annotate_type "Default")
+    (width_pages "100")
+    (width_start "80")
+    (width_End "80")
+    (IREFReportFile
+       ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.csv")
+    (IREFViewOutput "0")
+    (DRC_Scope "0")
+    (DRC_Action "0")
+    (DRC_Create_Warnings "TRUE")
+    (DRC_View_Output "FALSE")
+    (DRC_Preserved_Waived "FALSE")
+    (DRC_Run_Electrical_Rules "TRUE")
+    (DRC_Run_Physical_Rules "TRUE")
+    (DRC_Report_File
+       ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DRC")
+    (DRC_Check_Ports "TRUE")
+    (DRC_Check_Off-Page_Connectors "TRUE")
+    (DRC_Report_Ports_and_Off-page_Connectors "TRUE")
+    (DRC_SDT_Compatibility "FALSE")
+    (DRC_Report_Off-grid_Objects "TRUE")
+    (DRC_Check_Unconnected_Nets "TRUE")
+    (DRC_Check_for_Misleading_TAP "TRUE")
+    (DRC_Report_Netnames "TRUE")
+    (DRC_Check_Single_Node_Nets "TRUE")
+    (DRC_Run_Electrical_Custom_DRC "FALSE")
+    (DRC_Check_No_Driving_Source "TRUE")
+    (DRC_Check_Duplicate_NetNames "TRUE")
+    (DRC_Check_Floating_Pins "TRUE")
+    (DRC_Check_Physical_Power_Pins_Visibility "TRUE")
+    (DRC_Check_PCB_Footprint_Property "TRUE")
+    (DRC_Check_Normal_Convert_View_Sync "TRUE")
+    (DRC_Check_Incorrect_PinGroup_Assignment "TRUE")
+    (DRC_Check_High_Speed_Props_Syntax "TRUE")
+    (DRC_Check_Missing_Pin_Numbers "TRUE")
+    (DRC_Check_Device_With_No_Pins "TRUE")
+    (DRC_Check_Power_Ground_Short "TRUE")
+    (DRC_Identical_References "TRUE")
+    (DRC_Type_Mismatch "TRUE")
+    (DRC_Visible_Power_pins "TRUE")
+    (DRC_Report_Unused_Part_Packages "TRUE")
+    (DRC_Check_Name_Prop_For_HierBlocks "TRUE")
+    (DRC_Run_Physical_Custom_DRC "FALSE")
+    (Netlist_TAB "0")
+    (Board_sim_option "VHDL_flow")
+    (DOCKED "TRUE")
+    (DOCKING_POSITION "59420"))
+  (Folder "Outputs"
+    (File ".\gd32f103zet6_iot_board_recovered_2331.csv"
+      (Type "Report"))
+    (File ".\gd32f103zet6_iot_board_recovered_2331.drc"
+      (Type "Report"))
+    (File ".\allegro\pstxnet.dat"
+      (Type "Report")
+      (DisplayName "pstxnet.dat"))
+    (File ".\allegro\pstxprt.dat"
+      (Type "Report")
+      (DisplayName "pstxprt.dat"))
+    (File ".\allegro\pstchip.dat"
+      (Type "Report")
+      (DisplayName "pstchip.dat")))
+  (Folder "Referenced Projects")
+  (PartMRUSelector
+    (GND
+      (LibraryName "E:\CADENCE\SPB_16.6\TOOLS\CAPTURE\LIBRARY\CAPSYM.OLB")
+      (DeviceIndex "0"))
+    (HEADER1X5
+      (FullPartName "HEADER1X5.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CONNECTER.OLB")
+      (DeviceIndex "0"))
+    (HEADER1X3
+      (FullPartName "HEADER1X3.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CONNECTER.OLB")
+      (DeviceIndex "0"))
+    (RES_SMD
+      (FullPartName "RES_SMD.Normal")
+      (LibraryName "D:\LIBRARY\SCH\RESISTOR.OLB")
+      (DeviceIndex "0"))
+    (INA168
+      (FullPartName "INA168.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (LCD_ZJY240S10Z0TG01
+      (FullPartName "LCD_ZJY240S10Z0TG01.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CONNECTER.OLB")
+      (DeviceIndex "0"))
+    (N-MOS1
+      (FullPartName "N-MOS1.Normal")
+      (LibraryName "D:\LIBRARY\SCH\TRANSISTOR.OLB")
+      (DeviceIndex "0"))
+    (BEEP1
+      (FullPartName "BEEP1.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DISCRETE_MISC.OLB")
+      (DeviceIndex "0"))
+    (HEADER1X4
+      (FullPartName "HEADER1X4.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CONNECTER.OLB")
+      (DeviceIndex "0"))
+    (DS18B20U
+      (FullPartName "DS18B20U.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (RES_Photo
+      (FullPartName "RES_Photo.Normal")
+      (LibraryName "D:\LIBRARY\SCH\RESISTOR.OLB")
+      (DeviceIndex "0"))
+    (LED1
+      (FullPartName "LED1.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DIODE.OLB")
+      (DeviceIndex "0"))
+    (CAP_NP
+      (FullPartName "CAP_NP.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CAPCITATOR.OLB")
+      (DeviceIndex "0"))
+    (BUTTON_4PIN
+      (FullPartName "BUTTON_4PIN.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DISCRETE_MISC.OLB")
+      (DeviceIndex "0"))
+    (LED_CK
+      (FullPartName "LED_CK.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DIODE.OLB")
+      (DeviceIndex "0"))
+    (NPN
+      (FullPartName "NPN.Normal")
+      (LibraryName "D:\LIBRARY\SCH\TRANSISTOR.OLB")
+      (DeviceIndex "0"))
+    (DIODE_SCHOTTKY1
+      (FullPartName "DIODE_SCHOTTKY1.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DIODE.OLB")
+      (DeviceIndex "0"))
+    (HFD45_S
+      (FullPartName "HFD45_S.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DISCRETE_MISC.OLB")
+      (DeviceIndex "0"))
+    (HT7K1201
+      (FullPartName "HT7K1201.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (TLV_247
+      (FullPartName "TLV_247.Normal")
+      (LibraryName "D:\LIBRARY\SCH\DIODE.OLB")
+      (DeviceIndex "0"))
+    (LY62256
+      (FullPartName "LY62256.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (TF_01A
+      (FullPartName "TF_01A.Normal")
+      (LibraryName "D:\LIBRARY\SCH\CONNECTER.OLB")
+      (DeviceIndex "0"))
+    (AT24C02D
+      (FullPartName "AT24C02D.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (GD25QXX
+      (FullPartName "GD25QXX.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0"))
+    (ESP_12F
+      (FullPartName "ESP_12F.Normal")
+      (LibraryName "D:\LIBRARY\SCH\IC.OLB")
+      (DeviceIndex "0")))
+  (GlobalState
+    (FileView
+      (Path "Design Resources")
+      (Path "Design Resources" ".\gd32f103zet6_iot_board_recovered_2331.dsn")
+      (Path "Design Resources" ".\gd32f103zet6_iot_board_recovered_2331.dsn"
+         "SCHEMATIC1")
+      (Path "Outputs")
+      (Select "Design Resources" ".\gd32f103zet6_iot_board_recovered_2331.dsn"
+         "SCHEMATIC1" "09_MOTOR_RELAY"))
+    (HierarchyView)
+    (Doc
+      (Type "COrCapturePMDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -1 -1 0 250 0 1047"))
+      (Tab 0))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 276 925 -8 -31 278 2048 2 916")
+        (Scroll "224 874")
+        (Zoom "216")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "08_SPI_I2C_TF_SRAM"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 313 1949 10 972")
+        (Scroll "-162 0")
+        (Zoom "108")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "09_MOTOR_RELAY"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 0 925 -8 -31 263 2059 6 849")
+        (Scroll "-219 46")
+        (Zoom "112")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "03_System Block"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 -1005 1151 34 1004")
+        (Scroll "-142 197")
+        (Zoom "156")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "10_SWITCH_LED"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 71 1867 -13 907")
+        (Scroll "0 135")
+        (Zoom "226")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "11_OTHER"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 177 1982 67 1033")
+        (Scroll "-247 -1")
+        (Zoom "108")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "04_Power"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 27 1521 55 686")
+        (Scroll "540 742")
+        (Zoom "216")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "07_USB_BLE_WIFI"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 260 668 260 908")
+        (Scroll "347 874")
+        (Zoom "216")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "05_MCU"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 315 1784 82 814")
+        (Scroll "543 0")
+        (Zoom "216")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "06_RS232_485_CAN"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 0 1631 0 558")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "02_Version&Update"))
+    (Doc
+      (Type "COrSchematicDoc")
+      (Frame
+        (Placement "44 0 1 -1 -1 -8 -31 26 1657 26 584")
+        (Scroll "0 0")
+        (Zoom "100")
+        (Occurrence "/"))
+      (Path
+         ".\GD32F103ZET6_IOT_BOARD_RECOVERED_2331.DSN")
+      (Schematic "SCHEMATIC1")
+      (Page "01_Cover")))
+  (MPSSessionName "yang")
+  (ISPCBBASICLICENSE "false"))
